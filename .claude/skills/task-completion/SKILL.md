@@ -9,7 +9,7 @@ Take one task from the backlog to a pull request that is linked to it.
 
 ## Tracker
 
-Read `.claude/dev-setup/config.md` to determine the task tracker, then read its adapter in `.claude/dev-setup/task-trackers/`. Operation names in *italics* below are headings in that adapter, which holds the actual commands and the tracker's own status names. If the tracker cannot be determined, or the adapter leaves a needed operation blank, stop and ask. Do not improvise against an unknown system.
+Read `../dev-setup/SKILL.md` (the `dev-setup` skill, installed next to this one; paths are relative to this skill's directory) to determine the task tracker, then read its adapter in `../dev-setup/task-trackers/`. Operation names in *italics* below are headings in that adapter, which holds the actual commands and the tracker's own status names. If the tracker cannot be determined, or the adapter leaves a needed operation blank, stop and ask. Do not improvise against an unknown system.
 
 The flow uses four statuses, which each adapter maps to what the tracker really has:
 

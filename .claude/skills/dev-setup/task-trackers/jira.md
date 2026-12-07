@@ -7,7 +7,7 @@ Access, first one available:
 
 If neither is available, stop and tell the user what is missing. Never write a token into a file or a command that gets committed.
 
-Project key and status names come from `config.md`. Workflows differ per project, so look up the real transitions rather than assuming names.
+Project key and status names come from the repo config. Workflows differ per project, so look up the real transitions rather than assuming names.
 
 ## Task reference format
 

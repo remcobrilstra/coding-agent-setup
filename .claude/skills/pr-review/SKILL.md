@@ -9,7 +9,7 @@ Review a pull request and post the findings as comments on it.
 
 ## Platform
 
-Read `.claude/dev-setup/config.md` to determine the git platform, then read its adapter in `.claude/dev-setup/git-platforms/`. Operation names in *italics* below are headings in that adapter, which holds the actual commands. If the platform cannot be determined, stop and ask.
+Read `../dev-setup/SKILL.md` (the `dev-setup` skill, installed next to this one; paths are relative to this skill's directory) to determine the git platform, then read its adapter in `../dev-setup/git-platforms/`. Operation names in *italics* below are headings in that adapter, which holds the actual commands. If the platform cannot be determined, stop and ask.
 
 ## Modes
 
@@ -18,7 +18,7 @@ Read `.claude/dev-setup/config.md` to determine the git platform, then read its 
 
 ## 1. Load the rules
 
-Read both, where they exist. The paths come from `config.md`; the defaults are:
+Read both, where they exist. The paths come from the repo config; the defaults are:
 
 1. Global review rules: `~/.claude/review-rules.md`
 2. Repo guidance: `review-guidance.md` at the repo root (fall back to `docs/`)

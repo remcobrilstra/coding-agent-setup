@@ -9,7 +9,7 @@ Create a pull request for the current branch. A PR is only created once the chan
 
 ## Platform
 
-Read `.claude/dev-setup/config.md` to determine the git platform and the task tracker, then read the adapter for each (`.claude/dev-setup/git-platforms/`, `.claude/dev-setup/task-trackers/`). Operation names in *italics* below are headings in those adapters, which hold the actual commands. If the platform cannot be determined, stop and ask.
+Read `../dev-setup/SKILL.md` (the `dev-setup` skill, installed next to this one; paths are relative to this skill's directory) to determine the git platform and the task tracker, then read the adapter for each (`../dev-setup/git-platforms/`, `../dev-setup/task-trackers/`). Operation names in *italics* below are headings in those adapters, which hold the actual commands. If the platform cannot be determined, stop and ask.
 
 ## 1. Preconditions
 

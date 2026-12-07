@@ -1,12 +1,12 @@
 # Task tracker adapter: Azure Boards
 
-Tool: the `az` CLI with the `azure-devops` extension. Organization and project come from `config.md`, or from the git remote when the repo is hosted on Azure DevOps:
+Tool: the `az` CLI with the `azure-devops` extension. Organization and project come from the repo config, or from the git remote when the repo is hosted on Azure DevOps:
 
 ```bash
 az devops configure --defaults organization=https://dev.azure.com/<org> project=<project>
 ```
 
-State names depend on the project's process template, so take them from `config.md` when set. Otherwise read the states of an existing work item of the same type and map them:
+State names depend on the project's process template, so take them from the repo config when set. Otherwise read the states of an existing work item of the same type and map them:
 
 | Process | Ready | In progress | In review |
 |---|---|---|---|
@@ -30,7 +30,7 @@ az boards query --wiql "SELECT [System.Id], [System.Title], [Microsoft.VSTS.Comm
   ORDER BY [Microsoft.VSTS.Common.Priority] ASC, [Microsoft.VSTS.Common.StackRank] ASC" -o json
 ```
 
-Add `AND [System.IterationPath] = @currentIteration('<team>')` to stay within the current sprint, and an `[System.AreaPath] UNDER` clause when `config.md` sets an area path. The result order is the priority order.
+Add `AND [System.IterationPath] = @currentIteration('<team>')` to stay within the current sprint, and an `[System.AreaPath] UNDER` clause when the repo config sets an area path. The result order is the priority order.
 
 ## Read task
 

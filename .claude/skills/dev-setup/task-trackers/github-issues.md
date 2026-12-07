@@ -1,6 +1,6 @@
 # Task tracker adapter: GitHub Issues
 
-Tool: the `gh` CLI. Status is expressed with assignment and labels. Label names come from `config.md` when set; the defaults are `in-progress`, `needs-input` and `blocked`. Create a missing label with `gh label create <name>` instead of skipping the status update. If the repo also uses a Project board with a Status field, update that field too (`gh project item-edit`).
+Tool: the `gh` CLI. Status is expressed with assignment and labels. Label names come from the repo config when set; the defaults are `in-progress`, `needs-input` and `blocked`. Create a missing label with `gh label create <name>` instead of skipping the status update. If the repo also uses a Project board with a Status field, update that field too (`gh project item-edit`).
 
 ## Task reference format
 

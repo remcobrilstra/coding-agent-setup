@@ -9,7 +9,7 @@ Work through every open comment on a PR until each one is either resolved or wai
 
 ## Platform
 
-Read `.claude/dev-setup/config.md` to determine the git platform, then read its adapter in `.claude/dev-setup/git-platforms/`. Operation names in *italics* below are headings in that adapter, which holds the actual commands. If the platform cannot be determined, stop and ask.
+Read `../dev-setup/SKILL.md` (the `dev-setup` skill, installed next to this one; paths are relative to this skill's directory) to determine the git platform, then read its adapter in `../dev-setup/git-platforms/`. Operation names in *italics* below are headings in that adapter, which holds the actual commands. If the platform cannot be determined, stop and ask.
 
 Target: the PR number or URL given, otherwise the PR of the current branch (*Find PR for branch*). Use *Check out PR* and pull before starting.
 

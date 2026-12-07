@@ -12,7 +12,7 @@ Run every validation step the repo defines and report honestly what passed, fail
 Use the first source that defines them, in this order:
 
 1. A "Verify" or "Validation" section in `CLAUDE.md` or `AGENTS.md`. If it exists, it is authoritative: run exactly those commands.
-2. The CI definition: `.github/workflows/*.yml` on GitHub, `azure-pipelines.yml` and the templates it references on Azure DevOps (see *CI definition* in the adapter under `.claude/dev-setup/git-platforms/`). What CI runs is what must pass.
+2. The CI definition: `.github/workflows/*.yml` on GitHub, `azure-pipelines.yml` and the templates it references on Azure DevOps (see *CI definition* in the adapter under `../dev-setup/git-platforms/`). What CI runs is what must pass.
 3. Project manifests: `package.json` scripts, `Makefile`/`justfile` targets, `pyproject.toml`, `Cargo.toml`, `go.mod`, `*.sln`, and so on.
 
 In a monorepo, cover every package the current changes touch, plus the root-level checks.

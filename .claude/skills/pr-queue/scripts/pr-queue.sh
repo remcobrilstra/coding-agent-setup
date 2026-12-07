@@ -9,10 +9,10 @@
 #                                     -> runs the handle-pr-comments skill
 #   all       both (default)
 #
-# Usage: scripts/pr-queue.sh [review|comments|all] [--dry-run]
+# Usage: pr-queue.sh [review|comments|all] [--dry-run]
 #
 # Works on GitHub (gh) and Azure DevOps (az + azure-devops extension). The
-# platform is taken from .claude/dev-setup/config.md, or detected from the
+# platform is taken from the repo's .claude/dev-setup/config.md, or detected from the
 # origin remote when that says "auto".
 #
 # Environment:
